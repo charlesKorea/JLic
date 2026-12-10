@@ -1,0 +1,5 @@
+맥주소,이름,권한,앱,만료일
+AA-BB-CC-DD-EE-FF,홍길동,SDS,BAM|AL|PT,2026-12-31
+11:22:33:44:55:66,김관리,Admin,AL|JP|SP|BAM|PT,2026-12-31
+CCDDEEFF0011,박협력,2차,JP|PT,2026-06-30
+ff ee dd cc bb aa,이SCS,SCS,SP|AL|PT,
